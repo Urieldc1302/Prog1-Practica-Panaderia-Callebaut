@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Test", "Test\Test.csproj", "{76B8129A-72E9-45B0-9F02-E9A6A9165B2D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Clases", "Clases\Clases.csproj", "{F710E07C-2128-4004-AFA1-0EB850F8B58F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MiApi", "MiApi\MiApi.csproj", "{CF7F9BE0-067A-42BC-815A-71E9690E0606}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{76B8129A-72E9-45B0-9F02-E9A6A9165B2D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{76B8129A-72E9-45B0-9F02-E9A6A9165B2D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{76B8129A-72E9-45B0-9F02-E9A6A9165B2D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{76B8129A-72E9-45B0-9F02-E9A6A9165B2D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F710E07C-2128-4004-AFA1-0EB850F8B58F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F710E07C-2128-4004-AFA1-0EB850F8B58F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F710E07C-2128-4004-AFA1-0EB850F8B58F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F710E07C-2128-4004-AFA1-0EB850F8B58F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CF7F9BE0-067A-42BC-815A-71E9690E0606}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CF7F9BE0-067A-42BC-815A-71E9690E0606}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CF7F9BE0-067A-42BC-815A-71E9690E0606}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CF7F9BE0-067A-42BC-815A-71E9690E0606}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
